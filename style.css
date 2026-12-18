@@ -1,0 +1,880 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+    list-style:none;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+    background:#0a0f1f;
+    color:#ffffff;
+    overflow-x:hidden;
+}
+
+/* ===========================
+   SCROLL BAR
+=========================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#00bfff;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#0095ff;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(10,15,31,.90);
+    backdrop-filter:blur(15px);
+    z-index:1000;
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    color:#fff;
+}
+
+.logo span{
+    color:#00bfff;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar a{
+    color:white;
+    margin-left:30px;
+    font-size:17px;
+    transition:.3s;
+}
+
+.navbar a:hover{
+    color:#00bfff;
+}
+
+/* ===========================
+   HOME
+=========================== */
+
+.home{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:120px 8% 80px;
+
+    gap:60px;
+
+}
+
+.home-content{
+
+    flex:1;
+
+}
+
+.home-content h3{
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+}
+
+.home-content h1{
+
+    font-size:60px;
+
+    color:#00bfff;
+
+    margin-bottom:15px;
+
+}
+
+.home-content span{
+
+    color:#00eaff;
+
+}
+
+.home-content p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-top:20px;
+
+    max-width:650px;
+
+}
+
+/* ===========================
+   HOME IMAGE
+=========================== */
+
+.home-image{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.home-image img{
+
+    width:360px;
+
+    height:360px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:6px solid #00bfff;
+
+    box-shadow:0 0 35px #00bfff;
+
+    transition:.5s;
+
+}
+
+.home-image img:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 60px #00bfff;
+
+}
+/* ===========================
+   SOCIAL ICONS
+=========================== */
+
+.social-icons{
+    margin:30px 0;
+}
+
+.social-icons a{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:50px;
+    height:50px;
+    margin-right:15px;
+    border:2px solid #00bfff;
+    border-radius:50%;
+    color:#00bfff;
+    font-size:22px;
+    transition:.4s;
+}
+
+.social-icons a:hover{
+    background:#00bfff;
+    color:#fff;
+    box-shadow:0 0 20px #00bfff;
+    transform:translateY(-5px);
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    margin-right:15px;
+    border-radius:40px;
+    background:#00bfff;
+    color:#fff;
+    font-weight:600;
+    transition:.4s;
+}
+
+.btn:hover{
+    background:#0095ff;
+    box-shadow:0 0 20px #00bfff;
+    transform:scale(1.05);
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+section{
+    padding:100px 8%;
+}
+
+.heading{
+    text-align:center;
+    font-size:42px;
+    color:#00bfff;
+    margin-bottom:50px;
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+.about{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+}
+
+.about-img{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.about-img img{
+    width:330px;
+    height:330px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #00bfff;
+    box-shadow:0 0 30px #00bfff;
+}
+
+.about-content{
+    flex:1;
+}
+
+.about-content h2{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.about-content h2 span{
+    color:#00bfff;
+}
+
+.about-content h3{
+    font-size:28px;
+    color:#00eaff;
+    margin-bottom:20px;
+}
+
+.about-content p{
+    line-height:1.8;
+    font-size:17px;
+}
+
+/* ===========================
+   EDUCATION
+=========================== */
+
+.education-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.edu-box{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.edu-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #00bfff;
+}
+
+.edu-box i{
+    font-size:50px;
+    color:#00bfff;
+    margin-bottom:20px;
+}
+
+.edu-box h3{
+    margin-bottom:15px;
+}
+
+.edu-box p{
+    margin:8px 0;
+}
+/* ===========================
+   INTERNSHIPS
+=========================== */
+
+.internship-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.internship-box{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.08);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+}
+
+.internship-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #00bfff;
+}
+
+.internship-box i{
+    font-size:50px;
+    color:#00bfff;
+    margin-bottom:20px;
+}
+
+.internship-box h3{
+    margin-bottom:10px;
+    color:#00bfff;
+}
+
+.internship-box h4{
+    margin-bottom:15px;
+    color:#ffffff;
+}
+
+.internship-box p{
+    line-height:1.8;
+    color:#ddd;
+}
+
+/* ===========================
+   SKILLS
+=========================== */
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+}
+
+.skill-box{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+}
+
+.skill-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #00bfff;
+}
+
+.skill-box i{
+    font-size:50px;
+    color:#00bfff;
+    margin-bottom:15px;
+}
+
+.skill-box h3{
+    color:#fff;
+}
+
+/* ===========================
+   PROJECTS
+=========================== */
+
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.project-box{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+}
+
+.project-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #00bfff;
+}
+
+.project-box i{
+    font-size:55px;
+    color:#00bfff;
+    margin-bottom:20px;
+}
+
+.project-box h3{
+    color:#00bfff;
+    margin-bottom:15px;
+}
+
+.project-box p{
+    color:#ddd;
+    line-height:1.8;
+}
+/* ===========================
+   HACKATHONS
+=========================== */
+
+.hackathon-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.hackathon-box{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+}
+
+.hackathon-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #00bfff;
+}
+
+.hackathon-box h3{
+    color:#00bfff;
+    margin-bottom:15px;
+}
+
+.hackathon-box p{
+    color:#ddd;
+    line-height:1.8;
+}
+
+/* ===========================
+   CERTIFICATES
+=========================== */
+
+.certificate-box{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.certificate-box:hover{
+    transform: translateY(-10px);
+}
+
+.certificate-box p{
+    margin-top:10px;
+    color:#00eeff;
+    font-size:15px;
+    font-weight:600;
+}
+/* Certificate Images */
+
+.certificate-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.certificate-box{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:15px;
+}
+
+.certificate-box img{
+    width:100%;
+    height:200px;
+    object-fit:contain;
+    background:#fff;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.certificate-box h3{
+    color:#00bfff;
+    margin-bottom:10px;
+}
+
+.certificate-box .btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#00bfff;
+    color:#0a0f1f;
+    text-decoration:none;
+    border-radius:25px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.certificate-box .btn:hover{
+    background:#00eeff;
+    box-shadow:0 0 15px #00bfff;
+}
+
+
+/* ===========================
+   HACKERRANK
+=========================== */
+
+.hackerrank-box{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    padding:40px;
+    border-radius:20px;
+}
+
+.hackerrank-box i{
+    font-size:60px;
+    color:#00bfff;
+    margin-bottom:20px;
+}
+
+.hackerrank-box h3{
+    margin-bottom:15px;
+}
+
+.hackerrank-box p{
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.contact-box{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+}
+
+.contact-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #00bfff;
+}
+
+.contact-box i{
+    font-size:45px;
+    color:#00bfff;
+    margin-bottom:15px;
+}
+
+.contact-box h3{
+    margin-bottom:10px;
+}
+
+.contact-box p{
+    color:#ddd;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer{
+    background:#08101d;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:50px;
+}
+
+.footer h3{
+    color:#00bfff;
+    font-size:28px;
+}
+
+.footer p{
+    margin:15px 0;
+}
+
+.footer-icons{
+    margin:20px 0;
+}
+
+.footer-icons a{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:45px;
+    height:45px;
+    border:2px solid #00bfff;
+    border-radius:50%;
+    color:#00bfff;
+    font-size:20px;
+    margin:0 10px;
+    transition:.4s;
+}
+
+.footer-icons a:hover{
+    background:#00bfff;
+    color:#fff;
+}
+
+.copyright{
+    color:#aaa;
+    margin-top:20px;
+}
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.home-content,
+.home-image,
+.about,
+.education-container,
+.internship-container,
+.skills-container,
+.projects-container,
+.hackathon-container,
+.certificate-container,
+.contact-container,
+.hackerrank-box{
+    animation:fadeUp 1s ease;
+}
+
+/* ===========================
+   IMAGE HOVER
+=========================== */
+
+.home-image img,
+.about-img img{
+    transition:0.5s;
+}
+
+.home-image img:hover,
+.about-img img:hover{
+    transform:scale(1.08) rotate(2deg);
+}
+
+/* ===========================
+   CARD HOVER
+=========================== */
+
+.edu-box,
+.internship-box,
+.skill-box,
+.project-box,
+.hackathon-box,
+.certificate-box,
+.contact-box{
+    cursor:pointer;
+}
+
+.edu-box:hover,
+.internship-box:hover,
+.skill-box:hover,
+.project-box:hover,
+.hackathon-box:hover,
+.certificate-box:hover,
+.contact-box:hover{
+    border:1px solid #00bfff;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:991px){
+
+.header{
+    padding:20px 5%;
+}
+
+.home,
+.about{
+    flex-direction:column;
+    text-align:center;
+}
+
+.home-content h1{
+    font-size:45px;
+}
+
+.home-image img,
+.about-img img{
+    width:280px;
+    height:280px;
+}
+
+.navbar{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.navbar a{
+    margin:0;
+}
+
+}
+
+@media(max-width:768px){
+
+.heading{
+    font-size:34px;
+}
+
+.home-content h1{
+    font-size:38px;
+}
+
+.home-content h3{
+    font-size:22px;
+}
+
+.home-content p{
+    font-size:16px;
+}
+
+.btn{
+    display:block;
+    width:220px;
+    margin:15px auto;
+    text-align:center;
+}
+
+.social-icons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.social-icons a{
+    margin:10px;
+}
+
+.home-image img,
+.about-img img{
+    width:230px;
+    height:230px;
+}
+
+}
+
+@media(max-width:480px){
+
+.logo{
+    font-size:24px;
+}
+
+.navbar a{
+    font-size:14px;
+}
+
+.heading{
+    font-size:30px;
+}
+
+.home-content h1{
+    font-size:32px;
+}
+
+.footer h3{
+    font-size:22px;
+}
+
+}
+
+/* ===========================
+   END
+=========================== */
+.navbar a.active{
+    color:#00bfff;
+}
+
+#topBtn:hover{
+    background:#0095ff;
+    transform:scale(1.1);
+}
